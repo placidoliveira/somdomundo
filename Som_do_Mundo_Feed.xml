@@ -25,9 +25,9 @@ xmlns:media="http://search.yahoo.com/mrss/">
 			<itunes:name>Plácido Oliveira</itunes:name>
 			<itunes:email>radio@distintivoblue.com</itunes:email>
 		</itunes:owner>
-		<itunes:image href="https://archive.org/download/somdomundo2ed/capa2026.jpeg"/>
+<itunes:image href="https://archive.org/download/somdomundo2ed/capa2026.jpeg"/>
 		<image>
-			<url>https://raw.githubusercontent.com/placidoliveira/somdomundo/main/capa2026.jpg</url>
+			<url>https://archive.org/download/somdomundo2ed/capa2026.jpeg</url>
 			<title>Som do Mundo | UESB FM</title>
 			<link>https://radio.distintivoblue.com</link>
 		</image>
