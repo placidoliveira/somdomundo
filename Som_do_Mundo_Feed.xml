@@ -31,7 +31,74 @@ xmlns:media="http://search.yahoo.com/mrss/">
 			<itunes:category text="Music History"/>
 		</itunes:category>
 
+<!-- INÍCIO T2E10 - BLOCO 1 -->
+<item>
+  <title>Som do Mundo - T2E10 - Bloco 1: Especial Hora da Revisão (Parte I)</title>
+  <description><![CDATA["Enviar luz às profundezas do coração humano - Esta é a vocação do artista" (Robert Schumann). Na segunda temporada de SOM DO MUNDO, chegamos ao segundo ESPECIAL "HORA DA REVISÃO", revisitando todos os artistas dos quatro episódios anteriores, com uma faixa inédita de cada. Apresentação: Plácido Oliveira.]]></description>
+  <pubDate>Fri, 27 Nov 2026 15:00:00 -0300</pubDate>
+  <enclosure url="https://archive.org/download/somdomundo2ed/SOMDOMUNDO%20T2E10-B1%20-%20ESPECIALREVISAO.mp3" length="53477376" type="audio/mpeg" />
+  <guid isPermaLink="false">https://archive.org/download/somdomundo2ed/SOMDOMUNDO%20T2E10-B1%20-%20ESPECIALREVISAO.mp3</guid>
+  <itunes:duration>0:27:50</itunes:duration>
+  <itunes:season>2</itunes:season>
+  <itunes:episode>1</itunes:episode>
+</item>
+<!-- FIM T2E10 - BLOCO 1 -->
 
+<!-- INÍCIO T2E10 - BLOCO 2 -->
+<item>
+  <title>Som do Mundo - T2E10 - Bloco 2: Especial Hora da Revisão (Parte II)</title>
+  <description><![CDATA[Segundo bloco do Especial Hora da Revisão, revisitando os artistas dos quatro episódios anteriores com faixas inéditas.]]></description>
+  <pubDate>Fri, 27 Nov 2026 14:50:00 -0300</pubDate>
+  <enclosure url="https://archive.org/download/somdomundo2ed/SOMDOMUNDO%20T2E10-B2%20-%20ESPECIALREVISAO.mp3" length="50646220" type="audio/mpeg" />
+  <guid isPermaLink="false">https://archive.org/download/somdomundo2ed/SOMDOMUNDO%20T2E10-B2%20-%20ESPECIALREVISAO.mp3</guid>
+  <itunes:duration>0:26:21</itunes:duration>
+  <itunes:season>2</itunes:season>
+  <itunes:episode>2</itunes:episode>
+</item>
+<!-- FIM T2E10 - BLOCO 2 -->
+
+<!-- INÍCIO T2E10 - BLOCO 3 -->
+<item>
+  <title>Som do Mundo - T2E10 - Bloco 3: Especial Hora da Revisão (Parte III)</title>
+  <description><![CDATA[Terceiro bloco do Especial Hora da Revisão, trazendo mais uma seleção de faixas inéditas dos artistas apresentados recentemente no programa.]]></description>
+  <pubDate>Fri, 27 Nov 2026 14:40:00 -0300</pubDate>
+  <enclosure url="https://archive.org/download/somdomundo2ed/SOMDOMUNDO%20T2E10-B3%20-%20ESPECIALREVISAO.mp3" length="49702502" type="audio/mpeg" />
+  <guid isPermaLink="false">https://archive.org/download/somdomundo2ed/SOMDOMUNDO%20T2E10-B3%20-%20ESPECIALREVISAO.mp3</guid>
+  <itunes:duration>0:25:52</itunes:duration>
+  <itunes:season>2</itunes:season>
+  <itunes:episode>3</itunes:episode>
+</item>
+<!-- FIM T2E10 - BLOCO 3 -->
+
+<!-- INÍCIO T2E10 - BLOCO 4 -->
+<item>
+  <title>Som do Mundo - T2E10 - Bloco 4: Especial Hora da Revisão (Parte IV)</title>
+  <description><![CDATA[Quarto bloco e encerramento do segundo Especial Hora da Revisão da 2ª Temporada.
+
+FICHA TÉCNICA
+Produção, curadoria, apresentação, edição e programação: Plácido Oliveira
+Coordenação Técnica: Karin Guimarães
+Apoio Técnico Operacional: Andrey Oliveira e Alex Lima
+Coordenação UESB FM: Jacqueline Silva
+
+"Som do Mundo" é um produto do Sistema Uesb de Rádio e televisão Educativas - SURTE
+Universidade Estadual do Sudoeste da Bahia
+Vice-Reitora: Francislene Cerqueira de Jesus
+Reitor: Robério Rodrigues
+
+Trilhas (BG):
+Distintivo Blue & Mia Noon's - Fonky Joe (Plácido Oliveira);
+Mia Noon's - Lazy Beach Before Getting Back to the Trail (Plácido Oliveira);
+Vozes das vinhetas: Danilo Souza, Doni Pereira, Fabiana Alves, Iasmin Araujo.
+Arte da capa: Plácido Oliveira]]></description>
+  <pubDate>Fri, 27 Nov 2026 14:30:00 -0300</pubDate>
+  <enclosure url="https://archive.org/download/somdomundo2ed/SOMDOMUNDO%20T2E10-B4%20-%20ESPECIALREVISAO.mp3" length="83676364" type="audio/mpeg" />
+  <guid isPermaLink="false">https://archive.org/download/somdomundo2ed/SOMDOMUNDO%20T2E10-B4%20-%20ESPECIALREVISAO.mp3</guid>
+  <itunes:duration>0:43:36</itunes:duration>
+  <itunes:season>2</itunes:season>
+  <itunes:episode>4</itunes:episode>
+</item>
+<!-- FIM T2E10 - BLOCO 4 -->
 <!-- INÍCIO T2E09 - BLOCO 1 -->
 <item>
   <title>Som do Mundo - T2E09 - Bloco 1: Pink Turtle e Spider Murphy Gang</title>
