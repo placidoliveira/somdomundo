@@ -8,13 +8,13 @@ xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
 xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
 xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
 xmlns:media="http://search.yahoo.com/mrss/">
-	<channel>
+<channel>
 		<title>Som do Mundo | UESB FM</title>
 		<link>https://radio.distintivoblue.com</link>
 		<description>"Som do Mundo" é um programa semanal com 2h de duração, apresentando musicalidades incomuns ao rádio convencional, transmitido pela UESB FM, produzido e apresentado pelo músico e historiador Plácido Oliveira.</description>
 		<language>pt-br</language>
 		<copyright>Copyright @ 2026 Plácido Oliveira</copyright>
-		<pubDate>Sun, 05 Apr 2026 12:00:00 -0300</pubDate>
+		<pubDate>Fri, 27 Nov 2026 07:00:00 -0300</pubDate>
 		<atom:link href="https://placidoliveira.github.io/somdomundo/Som_do_Mundo_Feed.xml" rel="self" type="application/rss+xml"/>
 		
 		<itunes:author>Plácido Oliveira</itunes:author>
@@ -25,7 +25,12 @@ xmlns:media="http://search.yahoo.com/mrss/">
 			<itunes:name>Plácido Oliveira</itunes:name>
 			<itunes:email>radio@distintivoblue.com</itunes:email>
 		</itunes:owner>
-<itunes:image href="https://archive.org/download/somdomundo2ed/CAPA-PODCAST%202026.jpeg"/>
+		<itunes:image href="https://archive.org/download/somdomundo2ed/capa2026.jpeg"/>
+		<image>
+			<url>https://raw.githubusercontent.com/placidoliveira/somdomundo/main/capa2026.jpg</url>
+			<title>Som do Mundo | UESB FM</title>
+			<link>https://radio.distintivoblue.com</link>
+		</image>
 		
 		<itunes:category text="Music">
 			<itunes:category text="Music History"/>
